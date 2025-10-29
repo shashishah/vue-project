@@ -1,0 +1,5 @@
+
+// This was a stray duplicate file (missing .vue extension).
+// Keep it empty / valid JavaScript so the build won't try to parse Vue SFC syntax here.
+export default {};
+
